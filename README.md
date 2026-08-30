@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sigas Paudel</h1>
-<h3 align="center">A passionate Full Stack Developer from Nepal</h3>
+<h3 align="center">A passionate FrontEnd Developer from Nepal</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=carmenn0844a&label=Profile%20views&color=0e75b6&style=flat" alt="carmenn0844a" /> </p>
 
@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **Free Code Camp Responsive Design Course**
 
-- 🌱 I’m currently learning **HTML, CSS, JS, FrontEnd, BackEnd**
+- 🌱 I’m currently learning **HTML, CSS, JS, FrontEnd**
 
 - 👨‍💻 All of my projects are available at [https://github.com/CarmenN0844A?tab=repositories](https://github.com/CarmenN0844A?tab=repositories)
 
