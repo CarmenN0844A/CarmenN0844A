@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=carmenn0844a" alt="carmenn0844a" /></a> </p>
 
-- 🔭 I’m currently working on **Free Code Camp Responsive Design Course**
+- 🔭 I’m currently working on **Learning Frontend Web Developement**
 
-- 🌱 I’m currently learning **HTML, CSS, JS, FrontEnd**
+- 🌱 I’m currently learning **HTML, CSS, JS, React, Tailwind CSS and TypeScript**
 
 - 👨‍💻 All of my projects are available at [https://github.com/CarmenN0844A?tab=repositories](https://github.com/CarmenN0844A?tab=repositories)
 
